@@ -1,0 +1,10 @@
+# Dependency directories
+node_modules/
+
+# Local env files
+.env*
+!.env.example
+
+# OS metadata
+.DS_Store
+Thumbs.db
