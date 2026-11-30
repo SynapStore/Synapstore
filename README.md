@@ -47,4 +47,4 @@ No automated test suite is checked in. Backend has a manual WAF script: `npm run
 
 [BSD 3-Clause](LICENSE). Copyright (c) 2025, SreeCharan Desu.
 
-History shows a single import commit. SreeCharan Desu built the backend and notifications service (see backend `package.json` author and the notification worker/routes).
+SreeCharan Desu built the backend and notifications service.
